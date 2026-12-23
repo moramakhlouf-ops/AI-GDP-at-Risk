@@ -10,3 +10,7 @@ __pycache__/
 output/*.pkl
 output/*_log.txt
 output/run_log.txt
+
+# paper builder (unpublished manuscript text)
+code/06_paper.py
+code/paper_text*.py

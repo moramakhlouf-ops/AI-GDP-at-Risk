@@ -1,5 +1,7 @@
 # AI Readiness and Growth-at-Risk
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![Method](https://img.shields.io/badge/method-panel%20quantile%20regression-6f42c1) ![Bootstrap](https://img.shields.io/badge/inference-cluster%20bootstrap%20B%3D999-2ea44f) ![Data](https://img.shields.io/badge/data-150%20economies%2C%202017--2024-orange) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+
 **Is digital preparedness associated with smaller downside growth shocks under country risk?**
 
 This is an empirical macroeconomics project. It applies the IMF Growth-at-Risk framework (Adrian et al., 2019) to 150 economies over 2017-2024. It asks whether readiness for artificial intelligence lifts the *lower tail* of the GDP growth distribution, and whether that link weakens under political, financial or geopolitical risk.
@@ -70,7 +72,6 @@ code/
   04_figures.py             28 figures (matplotlib, 2D and 3D)
   05_tables.py              regression and descriptive tables (CSV)
   05b_observed_profiles.py  predictive distributions for observed country profiles
-  06_paper.py               assembles the paper as a Word document
 data/
   raw/                      downloaded source data
   panel.csv                 estimation panel (150 economies, 2017-2024)
@@ -83,7 +84,7 @@ output/                     tables (CSV), fitted GaR, country contributions, val
 ## Reproduce
 
 ```bash
-pip install pandas numpy scipy statsmodels scikit-learn joblib matplotlib requests pypdf openpyxl
+pip install -r requirements.txt
 python code/01_fetch.py && python code/01b_fetch_wgi_api.py && python code/01c_fetch_revision.py
 python code/02_build.py && python code/02b_build_long.py
 NJOBS=8 python code/03_estimate.py     # several hours with B = 999
