@@ -1,0 +1,1 @@
+World Bank WGI, 2026 update (source 3), lastupdated={'PV': '2026-09-25', 'GE': '2026-09-25', 'RQ': '2026-09-25', 'RL': '2026-09-25', 'CC': '2026-09-25', 'VA': '2026-09-25'}, downloaded 2026-12-23

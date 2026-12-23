@@ -1,0 +1,151 @@
+iso3,name,region,income,years
+ABW,Aruba,Latin America & Caribbean,High income,8
+AGO,Angola,Sub-Saharan Africa,Lower middle income,8
+ALB,Albania,Europe & Central Asia,Upper middle income,8
+ARG,Argentina,Latin America & Caribbean,Upper middle income,8
+ARM,Armenia,Europe & Central Asia,Upper middle income,8
+AUS,Australia,East Asia & Pacific,High income,8
+AUT,Austria,Europe & Central Asia,High income,8
+AZE,Azerbaijan,Europe & Central Asia,Upper middle income,8
+BEL,Belgium,Europe & Central Asia,High income,8
+BFA,Burkina Faso,Sub-Saharan Africa,Low income,8
+BGD,Bangladesh,South Asia,Lower middle income,8
+BGR,Bulgaria,Europe & Central Asia,High income,8
+BHR,Bahrain,Middle East & North Africa,High income,8
+BHS,"Bahamas, The",Latin America & Caribbean,High income,8
+BIH,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,8
+BLR,Belarus,Europe & Central Asia,Upper middle income,8
+BLZ,Belize,Latin America & Caribbean,Upper middle income,8
+BOL,Bolivia,Latin America & Caribbean,Lower middle income,8
+BRA,Brazil,Latin America & Caribbean,Upper middle income,8
+BRN,Brunei Darussalam,East Asia & Pacific,High income,8
+BTN,Bhutan,South Asia,Lower middle income,8
+BWA,Botswana,Sub-Saharan Africa,Upper middle income,8
+CAN,Canada,North America,High income,8
+CHE,Switzerland,Europe & Central Asia,High income,8
+CHL,Chile,Latin America & Caribbean,High income,8
+CHN,China,East Asia & Pacific,Upper middle income,8
+CIV,Côte d'Ivoire,Sub-Saharan Africa,Lower middle income,8
+CMR,Cameroon,Sub-Saharan Africa,Lower middle income,8
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,8
+COG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,8
+COL,Colombia,Latin America & Caribbean,Upper middle income,8
+COM,Comoros,Sub-Saharan Africa,Lower middle income,8
+CPV,Cabo Verde,Sub-Saharan Africa,Upper middle income,8
+CRI,Costa Rica,Latin America & Caribbean,High income,8
+CYP,Cyprus,Europe & Central Asia,High income,8
+CZE,Czechia,Europe & Central Asia,High income,8
+DEU,Germany,Europe & Central Asia,High income,8
+DJI,Djibouti,Middle East & North Africa,Lower middle income,8
+DNK,Denmark,Europe & Central Asia,High income,8
+DOM,Dominican Republic,Latin America & Caribbean,Upper middle income,8
+DZA,Algeria,Middle East & North Africa,Upper middle income,8
+ECU,Ecuador,Latin America & Caribbean,Upper middle income,8
+EGY,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,8
+ESP,Spain,Europe & Central Asia,High income,8
+EST,Estonia,Europe & Central Asia,High income,8
+ETH,Ethiopia,Sub-Saharan Africa,Low income,8
+FIN,Finland,Europe & Central Asia,High income,8
+FJI,Fiji,East Asia & Pacific,Upper middle income,8
+FRA,France,Europe & Central Asia,High income,8
+GBR,United Kingdom,Europe & Central Asia,High income,8
+GEO,Georgia,Europe & Central Asia,Upper middle income,8
+GHA,Ghana,Sub-Saharan Africa,Lower middle income,8
+GIN,Guinea,Sub-Saharan Africa,Lower middle income,8
+GMB,"Gambia, The",Sub-Saharan Africa,Low income,8
+GNB,Guinea-Bissau,Sub-Saharan Africa,Low income,8
+GRC,Greece,Europe & Central Asia,High income,8
+GTM,Guatemala,Latin America & Caribbean,Upper middle income,8
+HKG,"Hong Kong SAR, China",East Asia & Pacific,High income,8
+HND,Honduras,Latin America & Caribbean,Lower middle income,8
+HRV,Croatia,Europe & Central Asia,High income,8
+HTI,Haiti,Latin America & Caribbean,Lower middle income,8
+HUN,Hungary,Europe & Central Asia,High income,8
+IDN,Indonesia,East Asia & Pacific,Upper middle income,8
+IND,India,South Asia,Lower middle income,8
+IRL,Ireland,Europe & Central Asia,High income,8
+IRQ,Iraq,Middle East & North Africa,Upper middle income,8
+ISL,Iceland,Europe & Central Asia,High income,8
+ISR,Israel,Middle East & North Africa,High income,8
+ITA,Italy,Europe & Central Asia,High income,8
+JPN,Japan,East Asia & Pacific,High income,8
+KAZ,Kazakhstan,Europe & Central Asia,Upper middle income,8
+KEN,Kenya,Sub-Saharan Africa,Lower middle income,8
+KGZ,Kyrgyz Republic,Europe & Central Asia,Lower middle income,8
+KHM,Cambodia,East Asia & Pacific,Lower middle income,8
+KOR,"Korea, Rep.",East Asia & Pacific,High income,8
+KWT,Kuwait,Middle East & North Africa,High income,8
+LBY,Libya,Middle East & North Africa,Upper middle income,8
+LKA,Sri Lanka,South Asia,Upper middle income,8
+LSO,Lesotho,Sub-Saharan Africa,Lower middle income,8
+LTU,Lithuania,Europe & Central Asia,High income,8
+LUX,Luxembourg,Europe & Central Asia,High income,8
+LVA,Latvia,Europe & Central Asia,High income,8
+MAC,"Macao SAR, China",East Asia & Pacific,High income,8
+MAR,Morocco,Middle East & North Africa,Lower middle income,8
+MDA,Moldova,Europe & Central Asia,Upper middle income,8
+MDG,Madagascar,Sub-Saharan Africa,Low income,8
+MDV,Maldives,South Asia,Upper middle income,8
+MEX,Mexico,Latin America & Caribbean,Upper middle income,8
+MKD,North Macedonia,Europe & Central Asia,Upper middle income,8
+MLI,Mali,Sub-Saharan Africa,Low income,8
+MLT,Malta,Middle East & North Africa,High income,8
+MNE,Montenegro,Europe & Central Asia,Upper middle income,8
+MNG,Mongolia,East Asia & Pacific,Upper middle income,8
+MOZ,Mozambique,Sub-Saharan Africa,Low income,8
+MRT,Mauritania,Sub-Saharan Africa,Lower middle income,8
+MUS,Mauritius,Sub-Saharan Africa,Upper middle income,8
+MWI,Malawi,Sub-Saharan Africa,Low income,8
+MYS,Malaysia,East Asia & Pacific,Upper middle income,8
+NAM,Namibia,Sub-Saharan Africa,Lower middle income,8
+NER,Niger,Sub-Saharan Africa,Low income,8
+NIC,Nicaragua,Latin America & Caribbean,Lower middle income,8
+NLD,Netherlands,Europe & Central Asia,High income,8
+NOR,Norway,Europe & Central Asia,High income,8
+NPL,Nepal,South Asia,Lower middle income,8
+NZL,New Zealand,East Asia & Pacific,High income,8
+OMN,Oman,Middle East & North Africa,High income,8
+PAK,Pakistan,Middle East & North Africa,Lower middle income,8
+PAN,Panama,Latin America & Caribbean,High income,8
+PER,Peru,Latin America & Caribbean,Upper middle income,8
+PHL,Philippines,East Asia & Pacific,Upper middle income,8
+POL,Poland,Europe & Central Asia,High income,8
+PRT,Portugal,Europe & Central Asia,High income,8
+PRY,Paraguay,Latin America & Caribbean,Upper middle income,8
+PSE,West Bank and Gaza,Middle East & North Africa,Lower middle income,8
+QAT,Qatar,Middle East & North Africa,High income,8
+ROU,Romania,Europe & Central Asia,High income,8
+RUS,Russian Federation,Europe & Central Asia,High income,8
+RWA,Rwanda,Sub-Saharan Africa,Low income,8
+SAU,Saudi Arabia,Middle East & North Africa,High income,8
+SGP,Singapore,East Asia & Pacific,High income,8
+SLB,Solomon Islands,East Asia & Pacific,Lower middle income,8
+SLE,Sierra Leone,Sub-Saharan Africa,Low income,8
+SLV,El Salvador,Latin America & Caribbean,Upper middle income,8
+SMR,San Marino,Europe & Central Asia,High income,8
+SRB,Serbia,Europe & Central Asia,Upper middle income,8
+STP,São Tomé and Principe,Sub-Saharan Africa,Lower middle income,8
+SVK,Slovak Republic,Europe & Central Asia,High income,8
+SVN,Slovenia,Europe & Central Asia,High income,8
+SWE,Sweden,Europe & Central Asia,High income,8
+SWZ,Eswatini,Sub-Saharan Africa,Lower middle income,8
+SYC,Seychelles,Sub-Saharan Africa,High income,8
+THA,Thailand,East Asia & Pacific,Upper middle income,8
+TJK,Tajikistan,Europe & Central Asia,Lower middle income,8
+TLS,Timor-Leste,East Asia & Pacific,Lower middle income,8
+TON,Tonga,East Asia & Pacific,Upper middle income,8
+TUN,Tunisia,Middle East & North Africa,Lower middle income,8
+TUR,Türkiye,Europe & Central Asia,Upper middle income,8
+TZA,Tanzania,Sub-Saharan Africa,Lower middle income,8
+UGA,Uganda,Sub-Saharan Africa,Low income,8
+UKR,Ukraine,Europe & Central Asia,Upper middle income,8
+URY,Uruguay,Latin America & Caribbean,High income,8
+USA,United States,North America,High income,8
+UZB,Uzbekistan,Europe & Central Asia,Lower middle income,8
+VNM,Viet Nam,East Asia & Pacific,Upper middle income,8
+VUT,Vanuatu,East Asia & Pacific,Lower middle income,8
+WSM,Samoa,East Asia & Pacific,Upper middle income,8
+XKX,Kosovo,Europe & Central Asia,Upper middle income,8
+ZAF,South Africa,Sub-Saharan Africa,Upper middle income,8
+ZMB,Zambia,Sub-Saharan Africa,Lower middle income,8
+ZWE,Zimbabwe,Sub-Saharan Africa,Lower middle income,8

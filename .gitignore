@@ -1,0 +1,12 @@
+# Word/PDF drafts (contain reviewer comments) are not published
+*.docx
+*.pdf
+~$*
+# local backups and caches
+_backup_v1/
+__pycache__/
+*.pyc
+# large intermediate results (re-created by code/03_estimate.py)
+output/*.pkl
+output/*_log.txt
+output/run_log.txt

@@ -1,0 +1,8 @@
+Variable,beta(0.05) - beta(0.95),Bootstrap s.e.,p-value
+AI readiness,2.298,1.607,0.153
+Political risk,0.686,1.275,0.591
+Financial risk,-0.105,0.762,0.89
+Geopolitical risk,0.936,0.729,0.199
+AI x Political risk,-0.169,0.723,0.816
+AI x Financial risk,-0.943,0.762,0.216
+AI x Geopolitical risk,-0.28,0.374,0.455
